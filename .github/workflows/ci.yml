@@ -3,7 +3,7 @@ on: [push, pull_request]
 jobs:
   build:
     name: Build & test
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     container:
       image: httptoolkit/act-build-base:v3.0.0
 
